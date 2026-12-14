@@ -1,0 +1,18 @@
+{
+  "name": "SmartPocket — إدارة المصروف والأهداف",
+  "short_name": "SmartPocket",
+  "description": "تطبيق ذكي لإدارة المصروف الشخصي ومصاريف البيت والتارجت مع الشريك",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#36A18B",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
